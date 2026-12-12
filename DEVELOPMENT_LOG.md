@@ -68,6 +68,8 @@ nutrithm/
 - No `dio` — using `http` package for 3 NestJS calls
 - No local DB (hive/sqflite) — Supabase is the only data store
 - No separate service locator (get_it) — Riverpod handles DI
+- Supabase keys use the new naming: publishable key (`sb_publishable_...`, replaces legacy anon key) → env `SUPABASE_PUBLISHABLE_KEY` (Flutter + backend); secret key (`sb_secret_...`, replaces legacy service_role) → env `SUPABASE_SECRET_KEY` (backend only, never in Flutter). The `anonKey:` parameter in `Supabase.initialize` is supabase_flutter's own name and takes the publishable key.
+- Android build config: `compileSdk = 37` + `android.suppressUnsupportedCompileSdk=37` (AGP 9.1.0 officially tops out at 36, but androidx.core 1.19 / notifications / permission_handler need 37) and core library desugaring enabled (required by flutter_local_notifications). Run with Android Studio's JDK 25 — Flutter's "Java/Gradle incompatibility" message is misleading; read the actual Gradle error above it. Local-only: `gradle-wrapper.properties` points to a local Gradle zip (network blocks GitHub) — revert to the services.gradle.org URL before sharing.
 - Beta excludes: wearables, explore tab, recipes, photo/voice meal logging, streaks, gamification, subscriptions, exact nutrient quantities, advanced digestive-power learning, auto meal-plan generation
 
 ---

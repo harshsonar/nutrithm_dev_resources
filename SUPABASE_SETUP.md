@@ -97,7 +97,7 @@ Alternatively, you can copy all 14 files in numerical order and run them in one 
    - Example: `https://xyzcompany.supabase.co`
 4. Under **Project API keys**:
    - Copy the `anon` `public` key (for Flutter and NestJS public verification).
-   - Copy the `service_role` `secret` key (for NestJS backend only — **NEVER** expose in Flutter).
+   - Copy the `secret` key (formerly `service_role`) (for NestJS backend only — **NEVER** expose in Flutter).
 
 ---
 

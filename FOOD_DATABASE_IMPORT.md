@@ -74,7 +74,7 @@ All imported portions start with status `'unverified'` until confirmed against e
 1. Ensure `nutrithm_backend/.env` is configured with valid Supabase credentials:
    ```env
    SUPABASE_URL=https://your-project.supabase.co
-   SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+   SUPABASE_SECRET_KEY=your-supabase-secret-key
    ```
 2. Make sure dependencies are installed in `nutrithm_backend`.
 
