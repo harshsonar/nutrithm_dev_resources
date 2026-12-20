@@ -178,3 +178,4 @@ nutrithm/
 6. Default meal-reminder times are hardcoded in the UI instead of derived from body type/digestive curve/routine (§10); `daily_routines.timezone` is stored but unused.
 7. `012_rls_policies.sql` isn't idempotent (no `DROP POLICY IF EXISTS`) — only migration that can't be re-run safely.
 8. `AI_PROVIDER` env var is unused — `GeminiService` is hardwired, not actually provider-selectable per §14.
+- Added debug logs to app and backend startup (loud startup logs) so launch issues are visible in the console.
